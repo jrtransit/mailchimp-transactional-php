@@ -1,19 +1,24 @@
 {
-    "name": "mailchimp/transactional",
-    "version": "1.4.1",
-    "description": "",
+    "name": "jrtransit/mailchimp-transactional",
+    "description": "Unofficial fork of the Mailchimp Transactional PHP SDK, modified by JRTransit to support Guzzle 8 alongside Guzzle 6 and 7.",
+    "type": "library",
     "keywords": [
-        "swagger",
-        "php",
-        "sdk",
-        "api"
+        "mailchimp",
+        "mandrill",
+        "transactional email",
+        "guzzle"
     ],
-    "homepage": "http://swagger.io",
+    "homepage": "https://github.com/jrtransit/mailchimp-transactional-php",
     "license": "proprietary",
     "authors": [
         {
             "name": "Mailchimp",
             "homepage": "https://github.com/mailchimp/mailchimp-transactional-php"
+        },
+        {
+            "name": "JRTransit",
+            "homepage": "https://github.com/jrtransit",
+            "role": "Maintainer"
         }
     ],
     "require": {
@@ -21,7 +26,10 @@
         "ext-curl": "*",
         "ext-json": "*",
         "ext-mbstring": "*",
-        "guzzlehttp/guzzle": "^6.4 || ^7.2"
+        "guzzlehttp/guzzle": "^6.4 || ^7.2 || ^8.0"
+    },
+    "conflict": {
+        "mailchimp/transactional": "*"
     },
     "require-dev": {
         "phpunit/phpunit": "^8",
